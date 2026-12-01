@@ -33,22 +33,27 @@ These are static pages with no embedded forms, analytics or remote fonts. The
 screenshots use a synthetic example property, not user data. No store badge or
 live download claim is shown until the corresponding Play or App Store listing is available.
 
-The LandO pages describe build 3 (1.0.0), with Android/iPhone/iPad support,
-Firebase email/password accounts, Free/Pro demo plans, managed Gemini AI,
-account-level AI consent, account-specific local storage, backups, temporary
-ruler measurements, tap-to-insert points and individually dismissible hints.
-The public policy is synchronized with the bundled app policy effective
-November 26, 2026. Legacy-provider policy links are retained for older versions.
-Account-deletion requests use the support email at
-`/apps/lando/support/#delete-account`; signing out does not delete an account.
-The gallery now contains 15 native simulator/emulator captures taken November
-27, 2026: five each for iPhone (1320 × 2868), iPad (2064 × 2752) and Android
-(1080 × 1920). They show the light map, saved layers, temporary ruler, updated
-sign-in and dark map. Originals are in `assets/lando/screenshots/`, grouped by
-device. The support page includes visual examples beside the relevant help.
-Images use synthetic property data, retain map attribution, and open at full
-resolution. The earlier `/assets/lando/property-map.png` and
-`/assets/lando/saved-layers.png` URLs now serve the refreshed Android captures.
+The LandO pages describe the current account-first flow: choose Free, Monthly or
+Annual, create an account/sign in, confirm the selection, and open the map.
+Free includes one property, two areas, two saved measurements and an unlimited
+temporary ruler. Permanent first-property unlocks and additional property slots
+exclude AI. Subscriptions include unlimited mapping and 5,000 monthly AI units,
+without rollover. Purchases remain no-charge simulations with unset prices;
+store billing is not active. Permanent rights survive subscription expiry.
+
+Managed AI defaults to OpenAI, with Gemini available in the comparison build
+without hosted web search. Each provider has separate account consent. There is
+no personal-key setup, standalone AI-pack offer or on-device model flow.
+Properties and conversations remain account-specific and local; restore access
+and restore geometry from a backup are separate operations. Account deletion
+currently uses support email at `/apps/lando/support/#delete-account`.
+
+The screenshot gallery is refreshed from native synthetic-data captures dated
+November 30, 2026, including mapping, saved layers, ruler, sign-in, dark mode,
+plan selection, account creation and the account dashboard. Originals are in
+`assets/lando/screenshots/`, grouped by device. Keep map attribution visible.
+The public policy mirrors the bundled English app policy. Older adapter setup
+instructions have been removed from current product and support pages.
 
 The policy describes the current FormSubmit reporting integration.
 The owner approved a Google Form replacement, but its responder URL is still
