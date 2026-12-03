@@ -24,3 +24,7 @@
   .lando-help-screens { grid-template-columns: 1fr; }
   .lando-platform-gallery summary span { display: block; margin: 6px 0 0 20px; }
 }
+
+.lando-product-name { display: block; font-size: .48em; letter-spacing: .01em; margin-top: .25em; color: #c2f4d7; }
+
+.lando-sign-in-logo { float: right; width: 96px; height: auto; margin: 0 0 16px 24px; border-radius: 16px; }

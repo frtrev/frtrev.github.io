@@ -77,3 +77,14 @@ a newly signed build after the file is live; Apple may cache association files.
 Set the website on the saved LandO login in 1Password to
 `https://frtrev.github.io`. This association does not enable universal links
 or change authentication.
+
+## December 2, 2026 update
+
+LandO is now described as LandO Property Planner. Current product and support
+copy covers Google/Apple/email sign-in, explicit provider linking, timestamped
+credit activity and temporary usage-based cost diagnostics. The public privacy
+page mirrors the current bundled English policy, including social sign-in.
+Native map captures dated November 30 remain accurate; sign-in illustrations
+are identified separately where refreshed. Google OAuth branding is configured
+in Google Cloud, not controlled by this website. App store billing remains
+simulated; these pages do not announce a commercial subscription launch.
