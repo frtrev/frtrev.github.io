@@ -52,7 +52,7 @@ The screenshot gallery is refreshed from native synthetic-data captures dated
 November 30, 2026, including mapping, saved layers, ruler, sign-in, dark mode,
 plan selection, account creation and the account dashboard. Originals are in
 `assets/lando/screenshots/`, grouped by device. Keep map attribution visible.
-The public policy mirrors the bundled English app policy. Older adapter setup
+The public policy documents backend account records and local-data handling; review it alongside the bundled English app policy when data practices change. Older adapter setup
 instructions have been removed from current product and support pages.
 
 The policy describes the current FormSubmit reporting integration.
@@ -83,8 +83,16 @@ or change authentication.
 LandO is now described as LandO Property Planner. Current product and support
 copy covers Google/Apple/email sign-in, explicit provider linking, timestamped
 credit activity and temporary usage-based cost diagnostics. The public privacy
-page mirrors the current bundled English policy, including social sign-in.
+page includes social sign-in and backend account disclosures.
 Native map captures dated November 30 remain accurate; sign-in illustrations
 are identified separately where refreshed. Google OAuth branding is configured
 in Google Cloud, not controlled by this website. App store billing remains
 simulated; these pages do not announce a commercial subscription launch.
+
+## December 17, 2026 privacy update
+
+LandO privacy now separates Firebase identity and backend account, entitlement,
+consent and usage records from local property geometry and chat archives. It
+also covers conditional Apple subscription verification, temporary response-cache
+retention, native property geocoding and support-based account deletion. This
+update does not announce that store billing is live.
