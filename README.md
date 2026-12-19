@@ -96,3 +96,19 @@ consent and usage records from local property geometry and chat archives. It
 also covers conditional Apple subscription verification, temporary response-cache
 retention, native property geocoding and support-based account deletion. This
 update does not announce that store billing is live.
+
+## Sheet Music Rookie 1.0.5
+
+The product overview links to the approved App Store listing and describes
+on-device score/PDF scanning, lyric import, Karaoke Mode, saved MP3/WAV
+recordings, countdowns and optional Test accompaniment. Support and privacy
+pages describe the current recording and sharing behavior.
+
+`assets/sheet-music-rookie/105-*.png` contains the updated promotional header
+and five native iPhone simulator captures of the 1.0.5 app: home, score editor,
+Karaoke Mode options, scan-source options and recording settings. The score is
+an original C-major exercise, not user data. Earlier chord, volume and saved-score
+captures remain in the gallery and are labeled as the earlier interface.
+
+Verified with the app repository's local link checker (321 internal links,
+no missing targets or fragments), desktop rendering and a 390px mobile viewport.
